@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 148">
+<style>
+text{font-family:Verdana,sans-serif;fill:#effff9}
+.mono{font-family:Consolas,'Liberation Mono',monospace;fill:#99efd9}
+@keyframes drift{to{transform:translateX(-32px)}}
+@keyframes pulse{to{opacity:.28}}
+.light{animation:pulse 4s ease-in-out infinite alternate}
+.drift{animation:drift 12s ease-in-out infinite alternate}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.caret{display:none}}
+</style>
+<defs>
+<radialGradient id="sky" cx="79%" cy="69%" r="72%">
+<stop stop-color="#efac83"/><stop offset=".19" stop-color="#457d83"/><stop offset=".5" stop-color="#153f52"/><stop offset="1" stop-color="#081827"/>
+</radialGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#245461"/><stop offset="1" stop-color="#071725"/></linearGradient>
+<linearGradient id="mint"><stop stop-color="#76efd1" stop-opacity="0"/><stop offset=".5" stop-color="#90ffe1"/><stop offset="1" stop-color="#76efd1" stop-opacity="0"/></linearGradient>
+</defs><clipPath id="box"><rect width="1080" height="148" rx="16"/></clipPath>
+<g clip-path="url(#box)"><rect width="1080" height="148" fill="#091d2c"/>
+<text x="540" y="66" text-anchor="middle" font-size="39" style="font-family:Georgia,serif;font-style:italic">Thanks for stopping by.</text>
+<path class="drift" fill="none" stroke="#4594b0" stroke-opacity=".48" style="animation-duration:4s" d="M-50 85q160 -42 318 5t312 12 300 -12 300 -1"/>
+<path class="drift" fill="none" stroke="#56dab7" stroke-opacity=".48" style="animation-duration:4.6s" d="M-50 91q160 -42 318 5t312 12 300 -12 300 -1"/>
+<path class="drift" fill="none" stroke="#4594b0" stroke-opacity=".48" style="animation-duration:5.2s" d="M-50 97q160 -42 318 5t312 12 300 -12 300 -1"/>
+<path class="drift" fill="none" stroke="#56dab7" stroke-opacity=".48" style="animation-duration:5.8s" d="M-50 103q160 -42 318 5t312 12 300 -12 300 -1"/>
+<path class="drift" fill="none" stroke="#4594b0" stroke-opacity=".48" style="animation-duration:6.4s" d="M-50 109q160 -42 318 5t312 12 300 -12 300 -1"/>
+<path class="drift" fill="none" stroke="#56dab7" stroke-opacity=".48" style="animation-duration:7s" d="M-50 115q160 -42 318 5t312 12 300 -12 300 -1"/>
+<path class="drift" fill="none" stroke="#4594b0" stroke-opacity=".48" style="animation-duration:7.6s" d="M-50 121q160 -42 318 5t312 12 300 -12 300 -1"/>
+<path class="drift" fill="none" stroke="#56dab7" stroke-opacity=".48" style="animation-duration:8.2s" d="M-50 127q160 -42 318 5t312 12 300 -12 300 -1"/>
+<path class="drift" fill="none" stroke="#4594b0" stroke-opacity=".48" style="animation-duration:8.8s" d="M-50 133q160 -42 318 5t312 12 300 -12 300 -1"/>
+<path class="drift" fill="none" stroke="#56dab7" stroke-opacity=".48" style="animation-duration:9.399999999999999s" d="M-50 139q160 -42 318 5t312 12 300 -12 300 -1"/>
+<g transform="translate(95 -185)"><g class="drift"><path fill="#071826" d="M913 291q29 7 64-4l-12 11h-41Z M945 289v-64h2v64Z"/>
+<path fill="#ffe0aa" d="M942 233q-16 35-29 53l29-4Z"/><path fill="#e79771" d="M950 245l18 37-18-2Z"/>
+<path opacity=".5" d="M922 302h44l-10 5h-25Z" fill="#051522"/></g></g></g>
+</svg>

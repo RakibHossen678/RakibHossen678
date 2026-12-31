@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 24">
+<style>
+text{font-family:Verdana,sans-serif;fill:#effff9}
+.mono{font-family:Consolas,'Liberation Mono',monospace;fill:#99efd9}
+@keyframes drift{to{transform:translateX(-32px)}}
+@keyframes pulse{to{opacity:.28}}
+.light{animation:pulse 4s ease-in-out infinite alternate}
+.drift{animation:drift 12s ease-in-out infinite alternate}
+.glow{animation:sweep 9s ease-in-out infinite alternate}@keyframes sweep{from{transform:translateX(-360px)}to{transform:translateX(360px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.caret{display:none}}
+</style>
+<defs>
+<radialGradient id="sky" cx="79%" cy="69%" r="72%">
+<stop stop-color="#efac83"/><stop offset=".19" stop-color="#457d83"/><stop offset=".5" stop-color="#153f52"/><stop offset="1" stop-color="#081827"/>
+</radialGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#245461"/><stop offset="1" stop-color="#071725"/></linearGradient>
+<linearGradient id="mint"><stop stop-color="#76efd1" stop-opacity="0"/><stop offset=".5" stop-color="#90ffe1"/><stop offset="1" stop-color="#76efd1" stop-opacity="0"/></linearGradient>
+</defs><path stroke="#538d90" opacity=".44" d="M0 12H1080"/>
+<rect class="glow" x="360" y="11" width="360" height="2" fill="url(#mint)"/>
+<path fill="#54b59d" d="M540 3l9 9-9 9-9-9Z"/>
+</svg>
