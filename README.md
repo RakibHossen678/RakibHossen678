@@ -108,18 +108,17 @@ Let’s build something amazing together! 😊🚀
 
 ---
 
-### 📊 GitHub Stats
+<h2 align="center">⚡ GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://yourinsights.vercel.app/api/insight?username=rakibhossen678&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true&hide_langs=DockerFile" alt="GitHub Insights" />
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rakibhossen678&theme=github_dark&animation=rgb-soft" />
 </p>
 
-<div align="center">
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rakibhossen678&theme=github_dark" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rakibhossen678&theme=github_dark&exclude=Dockerfile" />
+</p>
 
-
-
-
-<div align="center">
-  <h4 align="center">Thank you for Visiting 💚 </h1>
-  <img src="https://profile-counter.glitch.me/RakibHossen678/count.svg?"  />
-</div>
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com/?user=rakibhossen678&background=0D1117&ring=00FFAA&fire=00FFAA&currStreakLabel=00FFAA&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&hide_border=true" />
+</p>
