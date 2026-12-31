@@ -120,5 +120,5 @@ Let’s build something amazing together! 😊🚀
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=rakibhossen678&background=0D1117&ring=00FFAA&fire=00FFAA&currStreakLabel=00FFAA&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&hide_border=true" />
+  <img width="100%" src="https://gitshine.com/card/rakibhossen678?layout=snake" alt="Contribution Snake" />
 </p>
