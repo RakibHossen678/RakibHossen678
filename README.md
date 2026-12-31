@@ -1,4 +1,4 @@
-![Profile Banner](https://res.cloudinary.com/dhzcneeew/image/upload/v1746609781/Front-end_c0lo8t.png)
+![Profile Banner](https://res.cloudinary.com/dhzcneeew/image/upload/v1798711244/Late-night_pixel_coder_s_workspace_bmkfdv.png)
 
 <h1 align="center">
   <span style="color: #00FFAA;">Hello, I'm Rakib Hossen 👋</span>
