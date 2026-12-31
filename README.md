@@ -119,6 +119,11 @@ Let’s build something amazing together! 😊🚀
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rakibhossen678&theme=github_dark&exclude=Dockerfile" />
 </p>
 
+
+<p align="center">
+  <img width="100%" src="https://terminal-readme-github-stats.vercel.app/api/stats?username=rakibhossen678&theme=hacker&effect=matrix" alt="GitHub Terminal" />
+</p>
+
 <p align="center">
   <img width="100%" src="https://gitshine.com/card/rakibhossen678?layout=snake" alt="Contribution Snake" />
 </p>
