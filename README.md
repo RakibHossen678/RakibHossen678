@@ -1,7 +1,7 @@
 <!-- ==================== PROFILE BANNER ==================== -->
 
 <p align="center">
-  <img src="https://res.cloudinary.com/dhzcneeew/image/upload/v1798711244/Late-night_pixel_coder_s_workspace_bmkfdv.png" width="100%" alt="Rakib Hossen - MERN Stack Developer" />
+  <img src="./rakib-banner.gif" width="100%" alt="Rakib Hossen - MERN Stack Developer" />
 </p>
 
 <!-- ==================== TYPING ANIMATION ==================== -->
